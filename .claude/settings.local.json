@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes --name reviewiq)",
+      "Read(//Users/prakethpotlapalli/**)",
+      "Bash(npx create-next-app@latest reviewiq-tmp --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(mv reviewiq-tmp/* localBusinessReview/)",
+      "Bash(mv reviewiq-tmp/.[^.]* localBusinessReview/)",
+      "Bash(rm -rf reviewiq-tmp)",
+      "Skill(claude-api)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/)",
+      "Bash(npx next *)",
+      "Bash(git -C /Users/prakethpotlapalli/localBusinessReview status)",
+      "Bash(gh auth *)",
+      "Bash(sudo chown -R prakethpotlapalli:staff ~/.config)",
+      "Bash(mkdir -p ~/.config/gh)",
+      "Bash(git add *)"
+    ]
+  }
+}
